@@ -9,6 +9,7 @@
 // ==/UserScript==
 
 (function () {
+
     function remove_popup() {
         Array.from(
             document.getElementsByClassName("fc-dialog-container")
