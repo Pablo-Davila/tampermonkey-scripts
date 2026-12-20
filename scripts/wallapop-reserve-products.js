@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         [Wallapop] Reserve products
 // @namespace    https://pablodavila.eu
-// @version      2025-11-06
+// @version      2026-12-20
 // @description  Mark all your products as reserved. Used twice, it allows you to update all products in the flick of an eye ;)
 // @author       Pablo Dávila Herrero
 // @match        https://es.wallapop.com/app/catalog/published
@@ -11,6 +11,9 @@
 (function () {
 
     function update_products() {
+        let cs = document.getElementsByClassName("btn-reactivate");
+        for(let c of cs) c.click();
+
         let a = document.getElementsByClassName("btn-reserve");
         for (let b of a) b.click();
     }
